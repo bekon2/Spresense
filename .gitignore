@@ -1,0 +1,14 @@
+﻿# 機密情報ファイル
+PAT.txt
+*.key
+*.pem
+*.env
+.env
+
+# OS生成ファイル
+.DS_Store
+Thumbs.db
+
+# エディタ設定
+.vscode/
+.idea/
